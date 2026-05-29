@@ -1,0 +1,8 @@
+ضع هنا ملف الأغنية باسم:  song.mp3
+
+أي:  public/music/song.mp3   ← أغنية شيرين (ولا أي أغنية عندك الحق فيها)
+
+إلا بغيتي تبدّل الاسم، بدّل السطر AUDIO_SRC فـ src/App.jsx.
+مهم: استعمل ملف عندك الحق فيه — الأغاني محمية بحقوق الطبع.
+-----
+Put your song file here named:  song.mp3   →  public/music/song.mp3
