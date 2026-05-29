@@ -1,0 +1,13 @@
+ضع صور الذكريات هنا بهاد الأسماء:
+
+  public/photos/1.jpg
+  public/photos/2.jpg
+  public/photos/3.jpg
+  public/photos/4.jpg
+  public/photos/5.jpg
+
+- إلا ماكانش شي ملف، كتبان بلاصتو بتصميم ملوّن (placeholder) بلا ما يخسر الموقع.
+- تقدر تبدّل الأسماء/العناوين/عدد الصور من لائحة PHOTOS فـ src/App.jsx.
+- تقدر تستعمل .png ولا .jpg (بدّل الامتداد فـ PHOTOS).
+-----
+Put your memory photos here as 1.jpg ... 5.jpg
